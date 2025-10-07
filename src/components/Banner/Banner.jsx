@@ -1,4 +1,4 @@
-import bannerImg from "../../assets/vector2.png";
+import bannerImg from "../../assets/vector1.png";
 
 const Banner = ({inProgress,resolved}) => {
   return (
